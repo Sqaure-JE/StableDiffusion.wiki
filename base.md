@@ -11,3 +11,5 @@ https://repo.anaconda.com/archive/ 들어간 후 2022.10버전 다운로드
 7. AnacondaPrompt로 다시 들어가서 
    : (diffusion) ~~ > cd stabe-diffusion-webui
 8. Anaconda Prompt : (diffusion) ~~ stabe-diffusion-webui>webui-user.bat
+
+한글 경로일 경우 에러가 날 수 있으므로 옮기기
